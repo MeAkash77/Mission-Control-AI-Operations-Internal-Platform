@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mission Control
+# Mission Control-AI-Operations-Internal-Platform
 
 **Open-source dashboard for AI agent orchestration.**
 
@@ -421,21 +421,21 @@ See [docs/deployment.md](docs/deployment.md) for detailed troubleshooting.
 
 ## Built with Mission Control
 
-Teams and projects using Mission Control in production. [Add yours!](https://github.com/builderz-labs/mission-control/issues/new?title=Showcase:%20[Your%20Project]&labels=showcase)
+Teams and projects using Mission Control in production. [Add yours!](https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform/issues/new?title=Showcase:%20[Your%20Project]&labels=showcase)
 
 | Project | Description |
 |---------|-------------|
-| [MUTX](https://x.com/mutxdev) | Agent infrastructure platform — ported and extended Mission Control for multi-agent orchestration |
-| [Builderz](https://builderz.dev) | AI agent fleet management across 32+ shipped products |
+| [MUTX](https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform) | Agent infrastructure platform — ported and extended Mission Control for multi-agent orchestration |
+| [Builderz](https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform) | AI agent fleet management across 32+ shipped products |
 
-> **Using Mission Control?** We'd love to feature you. Open an issue with the `showcase` label or tweet [@nyk_builderz](https://x.com/nyk_builderz).
+> **Using Mission Control?** We'd love to feature you. Open an issue with the `showcase` label or tweet [@Akash77](https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform).
 
 ## Roadmap
 
-See [open issues](https://github.com/builderz-labs/mission-control/issues) for planned work.
+See [open issues](https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform/issues) for planned work.
 
 - [ ] Agent-agnostic gateway support — connect any orchestration framework
-- [ ] **[Flight Deck](https://github.com/splitlabs/flight-deck)** — native desktop companion app (Tauri v2) with PTY terminal grid and system tray HUD
+- [ ] **[Flight Deck](https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform)** — native desktop companion app (Tauri v2) with PTY terminal grid and system tray HUD
 - [ ] First-class per-agent cost breakdowns
 - [ ] OAuth approval UI improvements
 - [ ] API token rotation UI
@@ -459,9 +459,9 @@ If you find this project useful, consider supporting the open-source work:
 
 **Need agent infrastructure built for your team?**
 
-[Builderz](https://builderz.dev) builds production AI agent systems, trading infrastructure, and Solana applications — 32+ products shipped across 15 countries.
+[Builderz](https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform) builds production AI agent systems, trading infrastructure, and Solana applications — 32+ products shipped across 15 countries.
 
-[Get in touch](https://builderz.dev) | [@nyk_builderz](https://x.com/nyk_builderz)
+[Get in touch](https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform) | [@Akash77](https://github.com/MeAkash77)
 
 </div>
 
@@ -473,7 +473,7 @@ If you find this project useful, consider supporting the open-source work:
 
 ## License
 
-[MIT](LICENSE) © 2026 [Builderz Labs](https://github.com/builderz-labs/mission-control)
+[MIT](LICENSE) © 2025 [Akash](https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform)
 
 
 ## FAQ
@@ -509,7 +509,7 @@ Mission Control is an open-source dashboard for AI agent orchestration. Manage A
 
 **One-Command Install:**
 ```bash
-git clone https://github.com/builderz-labs/mission-control.git
+git clone https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform.git
 cd mission-control
 bash install.sh --local     # or: bash install.sh --docker
 ```
