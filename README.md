@@ -62,7 +62,7 @@ Manage AI agent fleets, dispatch tasks, track costs, and coordinate multi-agent 
 ### One-Command Install
 
 ```bash
-git clone https://github.com/builderz-labs/mission-control.git
+git clone https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform.git
 cd mission-control
 bash install.sh --local     # or: bash install.sh --docker
 ```
@@ -78,7 +78,7 @@ The installer handles Node.js 22+, pnpm, dependencies, and auto-generates secure
 ### Manual Setup
 
 ```bash
-git clone https://github.com/builderz-labs/mission-control.git
+git clone https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform.git
 cd mission-control
 nvm use 22 && pnpm install
 pnpm dev                    # http://localhost:3000/setup
@@ -516,7 +516,7 @@ bash install.sh --local     # or: bash install.sh --docker
 
 **Manual Setup:**
 ```bash
-git clone https://github.com/builderz-labs/mission-control.git
+git clone https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform.git
 cd mission-control
 nvm use 22 && pnpm install
 pnpm dev                    # http://localhost:3000/setup
@@ -549,6 +549,6 @@ MIT License
 
 ### Help Resources
 
-- [Repository](https://github.com/builderz-labs/mission-control)
-- [Documentation](https://github.com/builderz-labs/mission-control/tree/main/docs)
-- [Issues](https://github.com/builderz-labs/mission-control/issues)
+- [Repository](https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform)
+- [Documentation](https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform/tree/main/docs)
+- [Issues](https://github.com/MeAkash77/Mission-Control-AI-Operations-Internal-Platform/issues)
